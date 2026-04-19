@@ -1,0 +1,14 @@
+{
+    "name": "simple-screening",
+    "version": "1.0.0",
+    "description": "Multi-company stock screening dashboard with Playwright scraping",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js",
+        "scrape:all": "cd playwright && npx playwright test tests/screener-scraper.spec.js --headed"
+    },
+    "dependencies": {
+        "express": "^5.1.0",
+        "xlsx": "^0.18.5"
+    }
+}
